@@ -5,6 +5,7 @@ Each title links to a detailed Markdown summary. Entries are sorted by the date 
 | Date | Paper title and summary |
 | --- | --- |
 | 2026-12-23 | [AutoClimb: Recursive Rubric Self-Improvement for Long-Horizon Agents](./2026-12-23%20-%20AutoClimb.md) |
+| 2026-12-23 | [ResearchTree: Measuring the Research Horizon of Language Models](./2026-12-23%20-%202612.39702.md) |
 | 2026-12-22 | [R³ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver](./2026-12-22%20-%202612.35479.md) |
 | 2026-12-20 | [Recursive Autonomous Science through Self-Improving Agent Harnessing](./2026-12-20%20-%202612.33746.md) |
 | 2026-12-17 | [EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis](./2026-12-17%20-%202612.29131.md) |
