@@ -13,6 +13,7 @@ Each title links to a detailed Markdown summary. Entries are sorted by the date 
 | 2026-12-15 | [Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation](./2026-12-15%20-%202612.24800.md) |
 | 2026-12-14 | [Aligning Autoresearch: Co-Improvement between Agents and Humans](./2026-12-14%20-%202610.38882.md) |
 | 2026-12-11 | [RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design](./2026-12-11%20-%202612.18215.md) |
+| 2026-12-10 | [FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation](./2026-12-10%20-%202612.16214.md) |
 | 2026-12-10 | [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](./2026-12-10%20-%202612.17333.md) |
 | 2026-12-09 | [EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator](./2026-12-09%20-%202612.15347.md) |
 | 2026-12-08 | [Reference-Free Skill-Based Self-Evolution for Professional Work](./2026-12-08%20-%202612.13587.md) |
