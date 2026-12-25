@@ -2,8 +2,6 @@
 
 Each title links to a detailed Markdown summary. Entries are sorted by the date in the summary filename, newest first.
 
-## December 2026
-
 | Date | Paper title and summary |
 | --- | --- |
 | 2026-12-23 | [AutoClimb: Recursive Rubric Self-Improvement for Long-Horizon Agents](./2026-12-23%20-%20AutoClimb.md) |
@@ -30,7 +28,3 @@ Each title links to a detailed Markdown summary. Entries are sorted by the date 
 | 2026-12-01 | [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](./2026-12-01%20-%202612.02821.md) |
 | 2026-12-01 | [EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](./2026-12-01%20-%202612.02431.md) |
 | 2026-12-01 | [μSmith: An Agentic Factory for the Fastest Specialized LLM Serving Engines](./2026-12-01%20-%202612.02898.md) |
-
-## Adding a summary
-
-Use a dated Markdown filename and add a row for the paper’s title with a relative link to that file.
