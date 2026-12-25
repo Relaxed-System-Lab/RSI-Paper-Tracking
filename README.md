@@ -1,5 +1,7 @@
 # RSI Paper Tracking
 
+![A pelican pedals uphill to catch new RSI papers from a team of agents in a cloud](./assets/chasing-rsi.svg)
+
 This repository tracks research on recursive self-improvement (RSI), autonomous research agents, and the data feedback loops that support them. It contains an automated daily report archive, a curated collection of paper summaries, and the materials needed to run either workflow yourself.
 
 ## Set up the daily scheduled task
