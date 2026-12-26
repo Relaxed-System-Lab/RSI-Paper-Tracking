@@ -4,6 +4,7 @@ Each title links to a detailed Markdown summary. Entries are sorted by the date 
 
 | Date | Paper title and summary |
 | --- | --- |
+| 2026-12-24 | [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](./2026-12-24%20-%202612.41368.md) |
 | 2026-12-23 | [AutoClimb: Recursive Rubric Self-Improvement for Long-Horizon Agents](./2026-12-23%20-%20AutoClimb.md) |
 | 2026-12-23 | [Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate](./2026-12-23%20-%202612.39353.md) |
 | 2026-12-23 | [ResearchTree: Measuring the Research Horizon of Language Models](./2026-12-23%20-%202612.39702.md) |
