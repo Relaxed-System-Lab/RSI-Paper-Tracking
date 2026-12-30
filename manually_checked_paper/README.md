@@ -4,6 +4,7 @@ Each title links to a detailed Markdown summary. Entries are sorted by the date 
 
 | Date | Paper title and summary |
 | --- | --- |
+| 2026-12-28 | [FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines](./2026-12-28%20-%202612.45300.md) |
 | 2026-12-24 | [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](./2026-12-24%20-%202612.41368.md) |
 | 2026-12-24 | [RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes](./2026-12-24%20-%202612.40527.md) |
 | 2026-12-23 | [AutoClimb: Recursive Rubric Self-Improvement for Long-Horizon Agents](./2026-12-23%20-%20AutoClimb.md) |
